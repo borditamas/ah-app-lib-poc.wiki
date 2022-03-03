@@ -1,0 +1,1 @@
+![alt text](https://github.com/borditamas/ah-app-lib-poc/blob/development/docs/design_overview.png)
