@@ -3,5 +3,5 @@
 After the initialization of a CoreClient instance the use of its service operations are simple like this:
 
 ```
-data = CoreClient.service().operation(...);
+data = CoreClient.serviceA().operation1(...);
 ```
