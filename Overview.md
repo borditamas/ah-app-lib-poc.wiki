@@ -1,3 +1,7 @@
+### Libraries
+:package: arrowhead-application-lib-core-mandatory-_{version}_.jar <br/>
+:package: arrowhead-application-lib-core-support-datamanager-_{version}_.jar
+
 ### What these libraries give to your project?
 * Client component implementations for easy interaction with the Arrowhead Core Systems.
   * Automatic Core System and Service discovery.
