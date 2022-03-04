@@ -8,6 +8,8 @@
 :x: The exact implementation of sending messages via the network. <br/>
 :x: Capability to listening on a network.
 
+:fast_forward: Would like to have them out of the box? Check this!
+
 ### Libraries
 :package: arrowhead-application-lib-core-mandatory-_{version}_.jar <br/>
 :package: arrowhead-application-lib-core-support-eventhandler-_{version}_.jar <br/>
