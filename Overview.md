@@ -1,13 +1,15 @@
-### Libraries
-:package: arrowhead-application-lib-core-mandatory-_{version}_.jar <br/>
-:package: arrowhead-application-lib-core-support-datamanager-_{version}_.jar
-
 ### What these libraries give to your project?
-* Client component implementations for easy interaction with the Arrowhead Core Systems.
-  * Automatic Core System and Service discovery.
-  * The implementation of Core System Service consumption via its various interfaces.
-* A design pattern and useful components for implementing Arrowhead compliant system and services.
+:heavy_check_mark: Client component implementations for easy interaction with the Arrowhead Core Systems.<br/>
+:heavy_check_mark: Automatic Core System and Service discovery.<br/>
+:heavy_check_mark: The implementation of Core System Service consumption via its various interfaces.<br/>
+:heavy_check_mark: A design pattern and useful components for implementing Arrowhead compliant system and services.
 
 ### What these libraries not give to your project?
-* The exact implementation of sending messages via the network.
-* Capability to listening on a network.
+:x: The exact implementation of sending messages via the network. <br/>
+:x: Capability to listening on a network.
+
+### Libraries
+:package: arrowhead-application-lib-core-mandatory-_{version}_.jar <br/>
+:package: arrowhead-application-lib-core-support-eventhandler-_{version}_.jar <br/>
+:package: arrowhead-application-lib-core-support-choreographer-_{version}_.jar <br/>
+:package: arrowhead-application-lib-core-support-datamanager-_{version}_.jar <br/>
