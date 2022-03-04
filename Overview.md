@@ -8,7 +8,7 @@
 :x: The exact implementation of sending messages via the network. <br/>
 :x: Capability to listening on a network.
 
-:fast_forward: Would like to have them out of the box? Check this!
+:fast_forward: Would like to have them out of the box? Check [this](https://github.com/borditamas/ah-app-lib-spring-poc/wiki)!
 
 ### Libraries
 :package: arrowhead-application-lib-core-mandatory-_{version}_.jar <br/>
