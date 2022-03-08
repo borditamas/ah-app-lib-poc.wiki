@@ -1,10 +1,10 @@
-### What these libraries give to your project?
+### What these libraries add to your project?
 :heavy_check_mark: Client component implementations for easy interaction with the Arrowhead Core Systems.<br/>
 :heavy_check_mark: Automatic Core System and Service discovery.<br/>
 :heavy_check_mark: The implementation of Core System Service consumption via its various interfaces.<br/>
 :heavy_check_mark: A design pattern and useful components for implementing Arrowhead compliant system and services.
 
-### What these libraries not give to your project?
+### What these libraries not add to your project?
 :x: The exact implementation of sending messages via the network. <br/>
 :x: Capability to listening on a network.
 
